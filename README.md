@@ -1,3 +1,4 @@
+```markdown
 ## Hi, I'm Nur Muhamad Rum 👋
 
 **Web & Mobile Developer** focused on building scalable web applications and cross-platform mobile apps with clean code, solid architecture, and great user experiences.
@@ -14,20 +15,38 @@
 
 **Languages & Core**
 
-\<p align="left">   \<a href="[https://www.typescriptlang.org/](https://www.typescriptlang.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg)" width="36" height="36" alt="TypeScript" />\</a>   \<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg)" width="36" height="36" alt="JavaScript" />\</a>   \<a href="[https://dart.dev/](https://dart.dev/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg)" width="36" height="36" alt="Dart" />\</a>   \<a href="[https://developer.mozilla.org/en-US/docs/Glossary/HTML5](https://developer.mozilla.org/en-US/docs/Glossary/HTML5)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg)" width="36" height="36" alt="HTML5" />\</a>   \<a href="[https://www.w3.org/TR/CSS/#css](https://www.w3.org/TR/CSS/#css)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg)" width="36" height="36" alt="CSS3" />\</a> \</p>
+<p align="left">
+  <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
+  <a href="https://dart.dev/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" width="36" height="36" alt="Dart" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
+  <a href="https://www.w3.org/TR/CSS/#css"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
+</p>
 
 **Frontend & Mobile**
 
-\<p align="left">   \<a href="[https://nextjs.org/](https://nextjs.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg)" width="36" height="36" alt="Next.js" />\</a>   \<a href="[https://react.dev/](https://react.dev/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg)" width="36" height="36" alt="React & React Native" />\</a>   \<a href="[https://flutter.dev/](https://flutter.dev/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg)" width="36" height="36" alt="Flutter" />\</a>   \<a href="[https://tailwindcss.com/](https://tailwindcss.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg)" width="36" height="36" alt="Tailwind CSS" />\</a> \</p>
+<p align="left">
+  <a href="https://nextjs.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="Next.js" /></a>
+  <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React & React Native" /></a>
+  <a href="https://flutter.dev/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" /></a>
+  <a href="https://tailwindcss.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="Tailwind CSS" /></a>
+</p>
 
 **Backend, Database & Cloud**
 
-\<p align="left">   \<a href="[https://nodejs.org/](https://nodejs.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg)" width="36" height="36" alt="Node.js" />\</a>   \<a href="[https://supabase.com/](https://supabase.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg)" width="36" height="36" alt="Supabase" />\</a>   \<a href="[https://www.postgresql.org/](https://www.postgresql.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg)" width="36" height="36" alt="PostgreSQL" />\</a>   \<a href="[https://firebase.google.com/](https://firebase.google.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg)" width="36" height="36" alt="Firebase" />\</a>   \<a href="[https://git-scm.com/](https://git-scm.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg)" width="36" height="36" alt="Git" />\</a> \</p>
+<p align="left">
+  <a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="Node.js" /></a>
+  <a href="https://supabase.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" width="36" height="36" alt="Supabase" /></a>
+  <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
+  <a href="https://firebase.google.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a>
+  <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
+</p>
 
 ### Connect with Me
 
-\<p align="left">
-&#x20; \<a href="[https://nurmuh.vercel.app](https://nurmuh.vercel.app)" target="\_blank">\<img src="[https://img.shields.io/badge/Portfolio-nurmuh.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-nurmuh.vercel.app-111827?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />\</a>
-&#x20; \<a href="[https://www.linkedin.com/in/nur-muhamad-rum](https://www.linkedin.com/in/nur-muhamad-rum)" target="\_blank">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />\</a>
-&#x20; \<a href="[https://www.instagram.com/nurmuhamadrum](https://www.instagram.com/nurmuhamadrum)" target="\_blank">\<img src="[https://img.shields.io/badge/Instagram-@nurmuhamadrum-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-@nurmuhamadrum-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />\</a>
-\</p>
+<p align="left">
+  <a href="https://nurmuh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-nurmuh.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nur-muhamad-rum"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/nurmuhamadrum"><img src="https://img.shields.io/badge/Instagram-@nurmuhamadrum-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+```
