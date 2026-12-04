@@ -8,7 +8,7 @@
 
 ## Featured Projects
 
-- [**KalaPaper**](https://kalapaper.vercel.app/) — Custom pocket photo zine storefront and digital platform.
+- [**KalaPaper.id**](https://kalapaper.vercel.app/) — Custom pocket photo zine storefront and digital platform.
 - [**NikahPlan.id**](https://nikahplan.id) — Wedding budget planner with offline-first PWA architecture.
 - [**Connected Salesman**](https://play.google.com/store/apps/details?id=id.trakindo.pssales.app) — Enterprise mobile application built with React Native and SQLite.
 
