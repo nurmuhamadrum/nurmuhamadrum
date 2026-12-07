@@ -10,6 +10,7 @@
 
 - [**KalaPaper.id**](https://kalapaper.vercel.app/) — Custom pocket photo zine storefront and digital platform.
 - [**NikahPlan.id**](https://nikahplan.id) — Wedding budget planner with offline-first PWA architecture.
+- [**MeneNgopi.Shop**](https://menengopi.shop) — Modern coffee shop website with an interactive menu and product showcase.
 - [**Connected Salesman**](https://play.google.com/store/apps/details?id=id.trakindo.pssales.app) — Enterprise mobile application built with React Native and SQLite.
 
 ---
